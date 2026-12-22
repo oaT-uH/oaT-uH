@@ -92,7 +92,7 @@
 
 <img src="https://github.com/user-attachments/assets/7dbf9432-ad42-4018-b53c-381321b7ace0" width="500">
 
-<img src="https://github.com/user-attachments/assets/9e616bce-ceb6-4ee3-a300-d7ad019f636f" width="500">
+<img src="https://github.com/user-attachments/assets/9ab1ea20-3440-4078-b6b9-498db6b2a520" width="500">
 
 <img src="https://github.com/user-attachments/assets/defbe589-23d2-4047-8dd6-c909b138d92a" width="500">
 
