@@ -109,6 +109,10 @@
 
 <img src="https://github.com/user-attachments/assets/3d03910c-3811-48ff-8b29-3989d8800582" style="max-width: 100%; height: auto;">
 
+┈ -ˋˏ✿ˎˊ- ┈
+
+( ꜱᴇʀᴠᴇʀ : ɴᴀ ✦ ᴜɪᴅ : ɴᴏɴᴇ ᴅɪꜱᴄʟᴏꜱᴇᴅ )
+
 
 ʟᴀꜱᴛ ᴜᴘᴅᴀᴛᴇᴅ : 𝟣𝟤/𝟤𝟤/𝟤𝟢𝟤𝟨
 
