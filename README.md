@@ -157,14 +157,13 @@
 
 -ˋˏ ┈ ┈ ┈ ˎˊ-
 
-ᴄʜᴏᴏꜱᴇ ᴀɴʏ ᴏꜰ ᴛʜᴇꜱᴇ ᴍᴀʀᴋɪɴɢꜱ ᴀɴᴅ ᴀᴅᴅ ɪᴛ ᴀꜱ ʏᴏᴜʀ ꜰɪʀꜱᴛ ʟᴀʏᴇʀ ⇣
+ᴄʜᴏᴏꜱᴇ ᴛʜɪꜱ ᴍᴀʀᴋɪɴɢꜱ ᴀɴᴅ ᴀᴅᴅ ɪᴛ ᴀꜱ ʏᴏᴜʀ ꜰɪʀꜱᴛ ʟᴀʏᴇʀ ⇣
 
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/b6458496-a0e3-4f5a-9314-4c12099ca3d4"    width="50">
+
 <img src="https://github.com/user-attachments/assets/e555259d-5467-4989-89d7-8563de31ec0e"    width="50">
-<img src="https://github.com/user-attachments/assets/2ea48e0b-9020-4812-94e5-0a48b5864463"    width="50">
-<img src="https://github.com/user-attachments/assets/478ad178-4fe9-4cf7-99d4-6e7089dc77a4"    width="50">
+
 </div>
 
  -ˋˏ ┈ ┈ ┈ ˎˊ-
