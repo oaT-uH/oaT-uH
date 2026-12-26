@@ -216,7 +216,7 @@
 
   ᴛʜɪꜱ ɪꜱ ʜᴏᴡ ʏᴏᴜʀ ʟᴀʏᴇʀꜱ ꜱʜᴏᴜʟᴅ ʟᴏᴏᴋ ⇣
 
-<img src="https://github.com/user-attachments/assets/9896e4a1-aa27-4739-aa1d-78d4e7aed6a9" width="500">
+<img src="https://github.com/user-attachments/assets/bd19b7a5-4666-48ed-b5a7-73b751562057" width="500">
 
 #
 #
@@ -244,7 +244,7 @@
 
  ꜱᴏ ꜰᴀʀ, ʏᴏᴜʀ ᴘᴏɴʏ ꜱʜᴏᴜʟᴅ ʟᴏᴏᴋ ꜱɪᴍɪʟᴀʀ ᴛᴏ ᴛʜɪꜱ—ᴡɪᴛʜ ᴛʜᴇ ꜰᴀᴄᴇ ᴍᴀʀᴋɪɴɢꜱ ʟᴀʏᴇʀꜱ—ɪɴ ᴏʀᴅᴇʀ ⇣
 
-<img src="https://github.com/user-attachments/assets/e32d69b1-de5d-43d7-9a78-18dfc85e00b7"    width="400">
+<img src="https://github.com/user-attachments/assets/c4f23f12-14a9-4351-b1ff-8d3036c85103"   width="400">
 
 
 #
@@ -264,7 +264,7 @@
 
  𝐅𝐈𝐑𝐒𝐓 𝐕𝐀𝐑𝐈𝐀𝐍𝐓 : ɪ ʟᴏᴠᴇ ᴜꜱɪɴɢ ᴛʜɪꜱ ᴏɴᴇ.
 
-<img src="https://github.com/user-attachments/assets/57b58978-600e-400f-a3d4-052e98cefc8c"     width="400">
+<img src="https://github.com/user-attachments/assets/82a3356a-53d3-4c54-98b2-322f0acc5d40"     width="400">
 
 <details>
 <summary>ᴄʟɪᴄᴋ / ᴛᴀᴘ : ᴛᴏ ʟᴇᴀʀɴ</summary>
@@ -275,7 +275,7 @@
 
 ᴛʜᴇꜱᴇ ʟᴀʏᴇʀꜱ, ᴡɪʟʟ ʙᴇ ᴛʜᴇ ʟɪɢʜᴛᴇʀ ᴘᴀʀᴛꜱ ᴏꜰ ʏᴏᴜʀ ᴇʏᴇꜱ.
 
-<img src="https://github.com/user-attachments/assets/f90a8905-b795-4381-88b5-c48af33d71d9"     width="400">
+<img src="https://github.com/user-attachments/assets/09a5c000-7d00-4318-ae38-96246c2af83c"     width="400">
 <img src="https://github.com/user-attachments/assets/7ad66d19-0a56-4a85-8533-1fd36a03b173"     width="400">
 
 
@@ -309,7 +309,7 @@
 𝐒𝐄𝐂𝐎𝐍𝐃 𝐕𝐀𝐑𝐈𝐀𝐍𝐓 : ᴍʏ ꜰᴀᴠᴏʀɪᴛᴇ, ꜰᴏʀ ᴏʙᴠɪᴏᴜꜱ ʀᴇᴀꜱᴏɴꜱ.
 
 
-<img src="https://github.com/user-attachments/assets/0c1ed28f-a6b5-4c87-a9e9-7e6c14c8bab7"     width="400">
+<img src="https://github.com/user-attachments/assets/b28bc469-ed76-4dab-8a13-cbf4cdfeb51d"     width="400">
 
 <details>
 <summary>ᴄʟɪᴄᴋ / ᴛᴀᴘ : ᴛᴏ ʟᴇᴀʀɴ</summary>
@@ -328,7 +328,7 @@
 
 ᴛʜᴇꜱᴇ ʟᴀʏᴇʀꜱ, ᴡɪʟʟ ʙᴇ ᴛʜᴇ ʟɪɢʜᴛᴇʀ ᴘᴀʀᴛꜱ ᴏꜰ ʏᴏᴜʀ ᴇʏᴇꜱ.
 
-<img src="https://github.com/user-attachments/assets/e095e7bb-d4fb-4658-81af-a97c5f4ea042"    width="400">
+<img src="https://github.com/user-attachments/assets/e37f4592-4c68-4a83-9230-421b83432050"    width="400">
 <img src="https://github.com/user-attachments/assets/8a60bc2f-cecc-4b9b-ab7a-31ba65102bce"    width="400">
 
 -ˋˏ ┈ ┈ ┈ ˎˊ-
@@ -347,15 +347,15 @@
 
 >ᴍᴀᴋɪɴɢ ( 𝐋𝐚𝐲𝐞𝐫 𝟏 ) ᴀ ᴍᴇᴅɪᴜᴍ ꜱʜᴀᴅᴇ—ɢɪᴠᴇꜱ ʏᴏᴜʀ ᴇʏᴇꜱ—ᴍᴏʀᴇ ᴅᴇᴘᴛʜ ᴛᴏ ᴛʜᴇᴍ.
 
-<img src="https://github.com/user-attachments/assets/9c0638d4-a619-432c-9802-ddfe816bea2f"       width="400">
+<img src="https://github.com/user-attachments/assets/95d533c3-7770-491d-923e-c489c1fda381"       width="400">
 
 
-<img src="https://github.com/user-attachments/assets/1fa371df-ed73-4667-a5b2-b54831b446a4"       width="400">
+<img src="https://github.com/user-attachments/assets/6488c475-6592-48ba-bc91-09202289d545"       width="400">
 
 #
 
-<img src="https://github.com/user-attachments/assets/89d273ae-fee5-4fc9-9808-ea330e2f9364"        width="400">
-<img src="https://github.com/user-attachments/assets/1fd7398e-f6fb-415b-b293-3092aed1db83"        width="400">
+<img src="https://github.com/user-attachments/assets/1c3cd01a-20ca-42b9-aee0-f165cfbde91a"        width="400">
+<img src="https://github.com/user-attachments/assets/a87734ab-8b78-4c00-9ddc-801805962ca2"        width="400">
 
 >ᴍᴏᴠɪɴɢ ( 𝐋𝐚𝐲𝐞𝐫 𝟒 ) ᴀʙᴏᴠᴇ ᴡɪʟʟ ɢɪᴠᴇ ʏᴏᴜ ᴛʜᴇꜱᴇ ʀᴇꜱᴜʟᴛꜱ: ᴡʜɪᴄʜ ɪ ᴛʜɪɴᴋ ᴀʟꜱᴏ ʟᴏᴏᴋꜱ ɢᴏᴏᴅ!
 
@@ -368,7 +368,7 @@
 
 𝐓𝐇𝐈𝐑𝐃 𝐕𝐀𝐑𝐈𝐀𝐍𝐓 : ɪ ᴄᴀʟʟ ᴛʜɪꜱ ᴛʜᴇ ꜱᴜꜱ ʟᴏᴏᴋɪɴɢ ᴇʏᴇꜱ.
 
-<img src="https://github.com/user-attachments/assets/6c792ed3-17f9-4a4c-a505-5094634cb9ed"       width="400">
+<img src="https://github.com/user-attachments/assets/9d759204-0171-45b7-8f5d-c28816259857"       width="400">
 
 <details>
 <summary>ᴄʟɪᴄᴋ / ᴛᴀᴘ : ᴛᴏ ʟᴇᴀʀɴ</summary>
@@ -389,7 +389,7 @@
 
 >( 𝐋𝐚𝐲𝐞𝐫 𝟏 ) ᴡɪʟʟ ʙᴇ ᴛʜᴇ ʟɪɢʜᴛᴇʀ ᴘᴀʀᴛ.
 
-<img src="https://github.com/user-attachments/assets/8ee61bbb-119f-4621-a67d-cc3539b84c8a"       width="400">
+<img src="https://github.com/user-attachments/assets/437f3cff-a7d9-4e99-96a7-6277409d872b"       width="400">
 
 -ˋˏ ┈ ┈ ┈ ˎˊ-
 
