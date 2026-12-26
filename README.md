@@ -295,10 +295,10 @@
 
 >ᴍᴀᴋɪɴɢ ( 𝐋𝐚𝐲𝐞𝐫 𝟏 ) ᴀ ᴍᴇᴅɪᴜᴍ ꜱʜᴀᴅᴇ—ɢɪᴠᴇꜱ ʏᴏᴜʀ ᴇʏᴇꜱ—ᴍᴏʀᴇ ᴅᴇᴘᴛʜ ᴛᴏ ᴛʜᴇᴍ.
 
-<img src="https://github.com/user-attachments/assets/d69a8935-90da-4263-a5b9-d85769a3b1fd"      width="400">
+<img src="https://github.com/user-attachments/assets/76e65792-c418-467e-8871-b10452dbb093"      width="350">
 
 
-<img src="https://github.com/user-attachments/assets/1fa371df-ed73-4667-a5b2-b54831b446a4"       width="400">
+<img src="https://github.com/user-attachments/assets/6488c475-6592-48ba-bc91-09202289d545"      width="400">
 
 </details>
 
