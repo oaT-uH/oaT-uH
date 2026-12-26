@@ -392,17 +392,6 @@
 
 -ˋˏ ┈ ┈ ┈ ˎˊ-
 
-#
-
-𝗕𝗢𝗡𝗨𝗦
-
->ᴘʟᴀʏɪɴɢ ᴀʀᴏᴜɴᴅ ᴡɪᴛʜ ᴛʜᴇ ʟᴀʏᴇʀꜱ—ᴀɴᴅ ᴀʟꜱᴏ ᴜꜱɪɴɢ ᴅɪꜰꜰᴇʀᴇɴᴛ ᴇʏᴇꜱ ᴏɴ ᴇᴀᴄʜ ꜱɪᴅᴇ—ᴡɪʟʟ ʜᴇʟᴘ ʏᴏᴜʀ ᴘᴏɴʏ ʟᴏᴏᴋ ʟᴇꜱꜱ ꜱᴛɪꜰꜰ—ʟᴇꜱꜱ ʀᴏʙᴏᴛɪᴄ. ᴛʜɪꜱ ᴀᴘᴘʟɪᴇꜱ ᴛᴏ ᴀʟʟ **ᴠᴀʀɪᴀɴᴛꜱ** ꜱʜᴏᴡɴ ᴀʙᴏᴠᴇ. 
-ɪ ʀᴇᴄᴏᴍᴍᴇɴᴅ ᴇxᴘᴇʀɪᴍᴇɴᴛɪɴɢ ᴡɪᴛʜ ᴛʜᴇᴍ ᴀɴᴅ ꜰɪɴᴅɪɴɢ ʏᴏᴜʀ ᴘɪᴄᴋ!
-
-<img src="https://github.com/user-attachments/assets/9939675d-ac80-4118-8d3d-0fb05eb2e6ac"      width="400">
-
-
-<img src="https://github.com/user-attachments/assets/25306b82-23ab-422c-9527-92f8e8c697c3"      width="400">
 
 </details>
 
@@ -411,22 +400,13 @@
 
 𝐒𝐎𝐌𝐄𝐓𝐇𝐈𝐍𝐆 𝐓𝐎 𝐊𝐄𝐄𝐏 𝐈𝐍 𝐌𝐈𝐍𝐃:
 
-ɴᴏᴛ ᴀʟʟ ʜᴀɪʀꜱᴛʏʟᴇꜱ ᴡɪʟʟ ᴡᴏʀᴋ. 
+ᴘʟᴀʏɪɴɢ ᴀʀᴏᴜɴᴅ ᴡɪᴛʜ ᴛʜᴇ ʟᴀʏᴇʀꜱ—ᴀɴᴅ ᴀʟꜱᴏ ᴜꜱɪɴɢ ᴅɪꜰꜰᴇʀᴇɴᴛ ᴇʏᴇꜱ ᴏɴ ᴇᴀᴄʜ ꜱɪᴅᴇ—ᴡɪʟʟ ʜᴇʟᴘ ʏᴏᴜʀ ᴘᴏɴʏ ʟᴏᴏᴋ ʟᴇꜱꜱ ꜱᴛɪꜰꜰ—ʟᴇꜱꜱ ʀᴏʙᴏᴛɪᴄ. ᴛʜɪꜱ ᴀᴘᴘʟɪᴇꜱ ᴛᴏ ᴀʟʟ **ᴠᴀʀɪᴀɴᴛꜱ** ꜱʜᴏᴡɴ ᴀʙᴏᴠᴇ. 
+ɪ ʀᴇᴄᴏᴍᴍᴇɴᴅ ᴇxᴘᴇʀɪᴍᴇɴᴛɪɴɢ ᴡɪᴛʜ ᴛʜᴇᴍ ᴀɴᴅ ꜰɪɴᴅɪɴɢ ʏᴏᴜʀ ᴘɪᴄᴋ!
 
-<div align="center">
-‎ᴀᴅᴅɪɴɢ ᴀɴᴏᴛʜᴇʀ ʟᴀʏᴇʀ ᴏꜰ ꜰᴀᴄᴇ ᴍᴀʀᴋɪɴɢꜱ ( ʟɪᴋᴇ ᴛʜᴇ ɪᴍᴀɢᴇ ʙᴇʟᴏᴡ )—ꜱʜᴏᴜʟᴅ ᴅᴇᴀʟ ᴡɪᴛʜ ᴍᴏꜱᴛ ᴏꜰ ɪᴛ.
-</div>
-
-<div align="center">
-‎ ‎ ‎ ‎ ‎ ‎ ‎ 
-</div>
-
--ˋˏ ┈ ┈ ┈ ˎˊ-
+<img src="https://github.com/user-attachments/assets/f40707fe-7ae7-404b-988b-537427bc99f7"      width="400">
 
 
-
-<img src="https://github.com/user-attachments/assets/dccacf29-d13c-4fc3-ab09-4fe9994c32b8"      width="400">
-<img src="https://github.com/user-attachments/assets/36f255dc-efbe-40db-bdce-b020ee897a54"      width="500">
+<img src="https://github.com/user-attachments/assets/d01fe60e-4312-474f-8cea-eb39afde7c23"      width="400">
 
 
 #
