@@ -263,7 +263,7 @@
 
  𝐅𝐈𝐑𝐒𝐓 𝐕𝐀𝐑𝐈𝐀𝐍𝐓 : ɪ ʟᴏᴠᴇ ᴜꜱɪɴɢ ᴛʜɪꜱ ᴏɴᴇ.
 
-<img src="https://github.com/user-attachments/assets/82a3356a-53d3-4c54-98b2-322f0acc5d40"     width="400">
+<img src="https://github.com/user-attachments/assets/82a3356a-53d3-4c54-98b2-322f0acc5d40"     width="350">
 
 <details>
 <summary>ᴄʟɪᴄᴋ / ᴛᴀᴘ : ᴛᴏ ʟᴇᴀʀɴ</summary>
@@ -308,7 +308,7 @@
 𝐒𝐄𝐂𝐎𝐍𝐃 𝐕𝐀𝐑𝐈𝐀𝐍𝐓 : ᴍʏ ꜰᴀᴠᴏʀɪᴛᴇ, ꜰᴏʀ ᴏʙᴠɪᴏᴜꜱ ʀᴇᴀꜱᴏɴꜱ.
 
 
-<img src="https://github.com/user-attachments/assets/b28bc469-ed76-4dab-8a13-cbf4cdfeb51d"     width="400">
+<img src="https://github.com/user-attachments/assets/b28bc469-ed76-4dab-8a13-cbf4cdfeb51d"     width="350">
 
 <details>
 <summary>ᴄʟɪᴄᴋ / ᴛᴀᴘ : ᴛᴏ ʟᴇᴀʀɴ</summary>
@@ -367,7 +367,7 @@
 
 𝐓𝐇𝐈𝐑𝐃 𝐕𝐀𝐑𝐈𝐀𝐍𝐓 : ɪ ᴄᴀʟʟ ᴛʜɪꜱ ᴛʜᴇ ꜱᴜꜱ ʟᴏᴏᴋɪɴɢ ᴇʏᴇꜱ.
 
-<img src="https://github.com/user-attachments/assets/9d759204-0171-45b7-8f5d-c28816259857"       width="400">
+<img src="https://github.com/user-attachments/assets/9d759204-0171-45b7-8f5d-c28816259857"       width="350">
 
 <details>
 <summary>ᴄʟɪᴄᴋ / ᴛᴀᴘ : ᴛᴏ ʟᴇᴀʀɴ</summary>
