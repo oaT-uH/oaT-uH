@@ -243,7 +243,7 @@
 
  ꜱᴏ ꜰᴀʀ, ʏᴏᴜʀ ᴘᴏɴʏ ꜱʜᴏᴜʟᴅ ʟᴏᴏᴋ ꜱɪᴍɪʟᴀʀ ᴛᴏ ᴛʜɪꜱ—ᴡɪᴛʜ ᴛʜᴇ ꜰᴀᴄᴇ ᴍᴀʀᴋɪɴɢꜱ ʟᴀʏᴇʀꜱ—ɪɴ ᴏʀᴅᴇʀ ⇣
 
-<img src="https://github.com/user-attachments/assets/c4f23f12-14a9-4351-b1ff-8d3036c85103"   width="400">
+<img src="https://github.com/user-attachments/assets/c4f23f12-14a9-4351-b1ff-8d3036c85103"   width="350">
 
 
 #
