@@ -403,10 +403,10 @@
 ᴘʟᴀʏɪɴɢ ᴀʀᴏᴜɴᴅ ᴡɪᴛʜ ᴛʜᴇ ʟᴀʏᴇʀꜱ—ᴀɴᴅ ᴀʟꜱᴏ ᴜꜱɪɴɢ ᴅɪꜰꜰᴇʀᴇɴᴛ ᴇʏᴇꜱ ᴏɴ ᴇᴀᴄʜ ꜱɪᴅᴇ—ᴡɪʟʟ ʜᴇʟᴘ ʏᴏᴜʀ ᴘᴏɴʏ ʟᴏᴏᴋ ʟᴇꜱꜱ ꜱᴛɪꜰꜰ—ʟᴇꜱꜱ ʀᴏʙᴏᴛɪᴄ. ᴛʜɪꜱ ᴀᴘᴘʟɪᴇꜱ ᴛᴏ ᴀʟʟ **ᴠᴀʀɪᴀɴᴛꜱ** ꜱʜᴏᴡɴ ᴀʙᴏᴠᴇ. 
 ɪ ʀᴇᴄᴏᴍᴍᴇɴᴅ ᴇxᴘᴇʀɪᴍᴇɴᴛɪɴɢ ᴡɪᴛʜ ᴛʜᴇᴍ ᴀɴᴅ ꜰɪɴᴅɪɴɢ ʏᴏᴜʀ ᴘɪᴄᴋ!
 
-<img src="https://github.com/user-attachments/assets/f40707fe-7ae7-404b-988b-537427bc99f7"      width="400">
+<img src="https://github.com/user-attachments/assets/f40707fe-7ae7-404b-988b-537427bc99f7"      width="200">
 
 
-<img src="https://github.com/user-attachments/assets/d01fe60e-4312-474f-8cea-eb39afde7c23"      width="400">
+<img src="https://github.com/user-attachments/assets/d01fe60e-4312-474f-8cea-eb39afde7c23"      width="200">
 
 
 #
