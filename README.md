@@ -172,7 +172,7 @@
 ᴛʜᴇɴ ᴍᴀᴋᴇ ɪᴛ ᴀ ʟɪɢʜᴛ ᴄᴏʟᴏʀ.
 
 
-<img src="https://github.com/user-attachments/assets/84f14365-cac9-4646-bc17-61d5494b65df" width="500">
+<img src="https://github.com/user-attachments/assets/0b9ecc70-584d-4d25-ad50-cc8867b99794" width="500">
 
 <div align="center">
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ 
@@ -216,11 +216,11 @@
 
   ᴛʜɪꜱ ɪꜱ ʜᴏᴡ ʏᴏᴜʀ ʟᴀʏᴇʀꜱ ꜱʜᴏᴜʟᴅ ʟᴏᴏᴋ ⇣
 
-<img src="https://github.com/user-attachments/assets/e7020fd8-2940-4be7-bf0c-457369e53354" width="500">
-
+<img src="https://github.com/user-attachments/assets/9896e4a1-aa27-4739-aa1d-78d4e7aed6a9" width="500">
 
 #
 #
+
  -ˋˏ 𝐒𝐓𝐄𝐏 𝐅𝐎𝐔𝐑 ˎˊ-
 
 ᴀᴅᴅ ᴛʜᴇꜱᴇ ᴛᴡᴏ ᴍᴀʀᴋɪɴɢꜱ ᴀɴᴅ ᴍᴀᴋᴇ ᴛʜᴇᴍ ᴛʜᴇ ᴄᴏʟᴏʀ ᴏꜰ ʏᴏᴜʀ ᴘᴏɴʏ'ꜱ ꜰᴀᴄᴇ.
