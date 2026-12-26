@@ -424,7 +424,7 @@
 
  ┈ ┈ ┈ -ˋˏ ༻✿༺ ˎˊ- ┈ ┈ ┈ 
 
-<img src="https://github.com/user-attachments/assets/863577ed-2eda-449f-9b7d-85d2dc58a2c5"      width="200">
+<img src="https://github.com/user-attachments/assets/863577ed-2eda-449f-9b7d-85d2dc58a2c5"      width="50">
 
  
 </details>
