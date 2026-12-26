@@ -423,6 +423,10 @@
 ɪ'ʟʟ ɢʟᴀᴅʟʏ ʜᴇʟᴘ ʏᴏᴜ ᴏᴜᴛ 🎔
 
  ┈ ┈ ┈ -ˋˏ ༻✿༺ ˎˊ- ┈ ┈ ┈ 
+
+<img src="https://github.com/user-attachments/assets/863577ed-2eda-449f-9b7d-85d2dc58a2c5"      width="200">
+
+ 
 </details>
 
 #
