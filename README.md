@@ -346,15 +346,15 @@
 
 >ᴍᴀᴋɪɴɢ ( 𝐋𝐚𝐲𝐞𝐫 𝟏 ) ᴀ ᴍᴇᴅɪᴜᴍ ꜱʜᴀᴅᴇ—ɢɪᴠᴇꜱ ʏᴏᴜʀ ᴇʏᴇꜱ—ᴍᴏʀᴇ ᴅᴇᴘᴛʜ ᴛᴏ ᴛʜᴇᴍ.
 
-<img src="https://github.com/user-attachments/assets/95d533c3-7770-491d-923e-c489c1fda381"       width="400">
+<img src="https://github.com/user-attachments/assets/95d533c3-7770-491d-923e-c489c1fda381"       width="350">
 
 
 <img src="https://github.com/user-attachments/assets/6488c475-6592-48ba-bc91-09202289d545"       width="400">
 
 #
 
-<img src="https://github.com/user-attachments/assets/1c3cd01a-20ca-42b9-aee0-f165cfbde91a"        width="400">
-<img src="https://github.com/user-attachments/assets/a87734ab-8b78-4c00-9ddc-801805962ca2"        width="400">
+<img src="https://github.com/user-attachments/assets/1c3cd01a-20ca-42b9-aee0-f165cfbde91a"        width="200">
+<img src="https://github.com/user-attachments/assets/a87734ab-8b78-4c00-9ddc-801805962ca2"        width="200">
 
 >ᴍᴏᴠɪɴɢ ( 𝐋𝐚𝐲𝐞𝐫 𝟒 ) ᴀʙᴏᴠᴇ ᴡɪʟʟ ɢɪᴠᴇ ʏᴏᴜ ᴛʜᴇꜱᴇ ʀᴇꜱᴜʟᴛꜱ: ᴡʜɪᴄʜ ɪ ᴛʜɪɴᴋ ᴀʟꜱᴏ ʟᴏᴏᴋꜱ ɢᴏᴏᴅ!
 
