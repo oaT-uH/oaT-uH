@@ -21,7 +21,7 @@
 
 <div align="center">
 
--ˋˏ [ᴄᴀʀʀᴅ](https://oatuh.carrd.co/) ✿ [ᴀᴛᴀ](https://oatuh.atabook.org) ˎˊ- 
+ [ᴄᴀʀʀᴅ](https://oatuh.carrd.co/)  [ᴀᴛᴀ](https://oatuh.atabook.org) 
 
 </div>
 
