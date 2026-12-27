@@ -81,8 +81,7 @@
 
 ┈ -ˋˏ✿ˎˊ- ┈
 
--ˋˏ<img src="https://github.com/user-attachments/assets/727b84ef-8140-4c90-8ca1-090cf0de6f46" style="max-width: 100%; height: auto;">
-ˎˊ- 
+-ˋˏ<img src="https://github.com/user-attachments/assets/5aae8b35-1afe-437f-9376-f2f28de8b6f8" width="500">ˎˊ- 
 
 
 <img src="https://github.com/user-attachments/assets/90098634-861a-4ff2-84e8-2213e7c4f961" style="max-width: 100%; height: auto;">
@@ -101,8 +100,7 @@
 
 ┈ -ˋˏ✿ˎˊ- ┈
 
--ˋˏ<img  src="https://github.com/user-attachments/assets/c9036fa2-e32c-422b-807e-cf465c0df1e4" style="max-width: 100%; height: auto;">
-ˎˊ- 
+-ˋˏ<img src="https://github.com/user-attachments/assets/cbf6caf0-1ac0-4b3c-a44e-0bcde8f60097"  width="500">ˎˊ- 
 
 
 <img src="https://github.com/user-attachments/assets/3e036c9b-a109-4d8b-a961-94073373c142" style="max-width: 100%; height: auto;">
