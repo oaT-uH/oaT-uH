@@ -1,9 +1,11 @@
 
-<div align="center"><br>
+<div align="right">
 
 [ᴍᴇ](https://oatuh.carrd.co/) [ᴀᴛᴀ](https://oatuh.atabook.org)
 
-</div><br>
+</div>
+
+
 
 
 <div align="center">
