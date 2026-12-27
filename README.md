@@ -81,7 +81,7 @@
 
 ┈ -ˋˏ✿ˎˊ- ┈
 
--ˋˏ<img src="https://github.com/user-attachments/assets/5aae8b35-1afe-437f-9376-f2f28de8b6f8" width="500">ˎˊ- 
+-ˋˏ<img src="https://github.com/user-attachments/assets/5aae8b35-1afe-437f-9376-f2f28de8b6f8" width="520">ˎˊ- 
 
 
 <img src="https://github.com/user-attachments/assets/90098634-861a-4ff2-84e8-2213e7c4f961" style="max-width: 100%; height: auto;">
@@ -100,11 +100,12 @@
 
 ┈ -ˋˏ✿ˎˊ- ┈
 
--ˋˏ<img src="https://github.com/user-attachments/assets/cbf6caf0-1ac0-4b3c-a44e-0bcde8f60097"  width="500">ˎˊ- 
+-ˋˏ<img src="https://github.com/user-attachments/assets/cbf6caf0-1ac0-4b3c-a44e-0bcde8f60097"  width="520">ˎˊ- 
 
-<img src="https://github.com/user-attachments/assets/3e036c9b-a109-4d8b-a961-94073373c142"  width="500">
+<img src="https://github.com/user-attachments/assets/3e036c9b-a109-4d8b-a961-94073373c142" style="max-width: 100%; height: auto;">
 
-<img src="https://github.com/user-attachments/assets/3d03910c-3811-48ff-8b29-3989d8800582"  width="500">
+<img src="https://github.com/user-attachments/assets/3d03910c-3811-48ff-8b29-3989d8800582" style="max-width: 100%; height: auto;">
+
 
 ┈ -ˋˏ✿ˎˊ- ┈
 
