@@ -8,7 +8,7 @@
 -ˋˏ ꜰᴏʀ ᴘᴏɴʏ.ᴛᴏᴡɴ ˎˊ- 
 </div>
 
-<div align="center">
+<div align="left">
 
  [ᴍᴇ](https://oatuh.carrd.co/) .𖥔 ˖ [ᴀᴛᴀ](https://oatuh.atabook.org) 
 
