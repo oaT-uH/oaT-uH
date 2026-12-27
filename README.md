@@ -434,3 +434,8 @@
  </div>
 
 
+<div align="center"><br>
+
+[ᴍᴇ](https://oatuh.carrd.co/) [ᴀᴛᴀ](https://oatuh.atabook.org)
+
+</div>
