@@ -1,7 +1,7 @@
 
 <div align="right">
 
-[ᴍᴇ](https://oatuh.carrd.co/) [ᴀᴛᴀ](https://oatuh.atabook.org)
+-ˋˏ [ᴄᴀʀʀᴅ](https://oatuh.carrd.co/) ✿ [ᴀᴛᴀ](https://oatuh.atabook.org) ˎˊ- 
 
 </div>
 
