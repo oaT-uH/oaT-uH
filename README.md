@@ -3,6 +3,11 @@
 -ˋˏ ꜰᴏʀ ᴘᴏɴʏ.ᴛᴏᴡɴ ˎˊ- 
 </div>
 
+<div align="center"><br>
+
+[ᴍᴇ](https://oatuh.carrd.co/) [ᴀᴛᴀ](https://oatuh.atabook.org)
+
+</div><br>
 
 #
 #
@@ -55,6 +60,7 @@
 ![](https://komarev.com/ghpvc/?username=your-github-oaT-uH&color=cf3f36&label=-ˋ+ᴄ+ʟ+ɪ+ᴇ+ɴ+ᴛ+ꜱˎˊ-)
 
 </div>
+
 
 <div align="center">
 <details> <summary>-ˋˏ*ੈ✿⋆ˎˊ- </summary>
@@ -434,8 +440,3 @@
  </div>
 
 
-<div align="right"><br>
-
-[ᴍᴇ](https://oatuh.carrd.co/) [ᴀᴛᴀ](https://oatuh.atabook.org)
-
-</div>
