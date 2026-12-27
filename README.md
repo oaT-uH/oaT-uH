@@ -102,8 +102,9 @@
 
 -ˋˏ<img src="https://github.com/user-attachments/assets/cbf6caf0-1ac0-4b3c-a44e-0bcde8f60097"  width="500">ˎˊ- 
 
-<img src="https://github.com/user-attachments/assets/3e036c9b-a109-4d8b-a961-94073373c142"  width="480">
-<img src="https://github.com/user-attachments/assets/3d03910c-3811-48ff-8b29-3989d8800582"  width="480">
+<img src="https://github.com/user-attachments/assets/3e036c9b-a109-4d8b-a961-94073373c142"  width="500">
+
+<img src="https://github.com/user-attachments/assets/3d03910c-3811-48ff-8b29-3989d8800582"  width="500">
 
 ┈ -ˋˏ✿ˎˊ- ┈
 
