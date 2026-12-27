@@ -10,7 +10,7 @@
 
 <div align="center">
 
- [ᴍᴇ](https://oatuh.carrd.co/)  [ᴀᴛᴀ](https://oatuh.atabook.org) 
+ [ᴍᴇ](https://oatuh.carrd.co/) .𖥔 ˖ [ᴀᴛᴀ](https://oatuh.atabook.org) 
 
 </div>
 
