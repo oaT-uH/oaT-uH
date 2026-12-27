@@ -8,6 +8,14 @@
 -ˋˏ ꜰᴏʀ ᴘᴏɴʏ.ᴛᴏᴡɴ ˎˊ- 
 </div>
 
+<div align="center">
+
+ [ᴍᴇ](https://oatuh.carrd.co/)  [ᴀᴛᴀ](https://oatuh.atabook.org) 
+
+</div>
+
+
+
 #
 #
 
@@ -19,11 +27,6 @@
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ 
 </div>
 
-<div align="center">
-
- [ᴄᴀʀʀᴅ](https://oatuh.carrd.co/)  [ᴀᴛᴀ](https://oatuh.atabook.org) 
-
-</div>
 
 
 <div align="center">
