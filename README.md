@@ -1,12 +1,14 @@
 
 
 
-<div align="left">
+
+
+
+<div align="center">
 
  [ᴍᴇ](https://oatuh.carrd.co/) .𖥔 ˖ [ᴀᴛᴀ](https://oatuh.atabook.org) 
 
 </div>
-
 
 <div align="center">
 -ˋˏ ꜰᴏʀ ᴘᴏɴʏ.ᴛᴏᴡɴ ˎˊ- 
